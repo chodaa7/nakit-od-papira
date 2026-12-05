@@ -1,0 +1,9 @@
+# Loopia (Apache): početna je index.html, a HTML se uvek proverava sa serverom
+# da bi se nova verzija sajta videla odmah. CSS ima ?v=<commit> u linku, pa sme da se kešira.
+DirectoryIndex index.html
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
