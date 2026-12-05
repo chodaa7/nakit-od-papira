@@ -96,3 +96,5 @@ section { scroll-margin-top: 74px; }
 #uvecano::backdrop { background: rgba(20, 17, 15, 0.9); }
 #uvecano img { display: block; max-width: 92vw; max-height: 88vh; object-fit: contain; }
 .zatvori { position: fixed; top: 16px; right: 20px; background: #f46f36; color: #14110f; border: 0; width: 44px; height: 44px; font-size: 20px; font-weight: 900; cursor: pointer; }
+.cena { display: inline-block; margin: -12px 0 28px; padding: 8px 14px; border-left: 3px solid #f46f36; background: #ffffff; font-size: 15px; font-weight: 800; letter-spacing: 0.08em; }
+.cena strong { color: #c2410c; font-size: 20px; }
