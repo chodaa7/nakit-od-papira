@@ -8,16 +8,16 @@ p, small { font-family: system-ui, sans-serif; }
 .grid-hero { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; align-items: center; }
 .grid-split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-.gold { color: #d4a72c; }
+.gold { color: #f46f36; }
 
-.eye { display: block; color: #d4a72c; font-size: 12px; font-weight: 800; letter-spacing: 0.14em; margin-bottom: 12px; }
-.light .eye { color: #8a6a12; }
+.eye { display: block; color: #f46f36; font-size: 12px; font-weight: 800; letter-spacing: 0.14em; margin-bottom: 12px; }
+.light .eye { color: #c2410c; }
 h2 { font-size: clamp(36px, 4.5vw, 54px); font-weight: 900; line-height: 0.98; margin-bottom: 16px; }
 .lead { font-size: 16px; line-height: 1.6; color: #57534e; max-width: 560px; margin-bottom: 32px; }
 
 .btn { display: inline-block; font-weight: 800; font-size: 13px; letter-spacing: 0.1em; padding: 14px 24px; transition: 0.2s; border: 1px solid transparent; }
-.btn-gold { background: #d4a72c; color: #14110f; border-color: #d4a72c; }
-.btn-gold:hover, .btn-gold:focus-visible { background: #e8bd45; border-color: #e8bd45; }
+.btn-gold { background: #f46f36; color: #14110f; border-color: #f46f36; }
+.btn-gold:hover, .btn-gold:focus-visible { background: #ff8a55; border-color: #ff8a55; }
 .btn-out { color: #ffffff; border-color: rgba(255, 255, 255, 0.3); }
 .btn-out:hover, .btn-out:focus-visible { border-color: #ffffff; }
 .btns { display: flex; gap: 12px; flex-wrap: wrap; }
@@ -26,15 +26,12 @@ h2 { font-size: clamp(36px, 4.5vw, 54px); font-weight: 900; line-height: 0.98; m
 .navbar { background: #ffffff; color: #14110f; position: sticky; top: 0; z-index: 50; border-bottom: 1px solid #e7e5e4; }
 .nav-in { height: 74px; }
 .logo { display: flex; align-items: center; gap: 12px; }
-.logo-box { background: #14110f; color: #d4a72c; font-weight: 900; font-size: 20px; width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; }
-.logo strong { display: block; font-size: 20px; line-height: 1; letter-spacing: 0.06em; }
-.logo small { display: block; font-size: 10px; color: #78716c; letter-spacing: 0.14em; }
 .nav-links { display: flex; align-items: center; gap: 28px; font-size: 13px; font-weight: 800; letter-spacing: 0.08em; }
-.nav-links a:not(.btn):hover { color: #8a6a12; }
+.nav-links a:not(.btn):hover { color: #c2410c; }
 
 /* Hero: tamna podloga sa diskretnim "papirnim" uzorkom */
 .hero { padding: 100px 0 110px; background:
-  radial-gradient(circle at 85% 20%, rgba(212, 167, 44, 0.18), transparent 45%),
+  radial-gradient(circle at 85% 20%, rgba(244, 111, 54, 0.18), transparent 45%),
   repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.025) 0 2px, transparent 2px 22px),
   #14110f; }
 .hero h1 { font-size: clamp(52px, 7vw, 92px); font-weight: 900; line-height: 0.92; margin: 8px 0 22px; }
@@ -44,13 +41,13 @@ h2 { font-size: clamp(36px, 4.5vw, 54px); font-weight: 900; line-height: 0.98; m
 .card-head { font-size: 12px; font-weight: 800; letter-spacing: 0.12em; color: #a8a29e; padding: 14px 20px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
 .card-row { display: flex; gap: 18px; align-items: center; padding: 18px 20px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); transition: 0.2s; }
 .card-row:last-child { border-bottom: none; }
-.card-row:hover, .card-row:focus-visible { background: rgba(212, 167, 44, 0.08); }
-.card-row > strong { color: #d4a72c; font-size: 26px; font-weight: 900; min-width: 44px; }
+.card-row:hover, .card-row:focus-visible { background: rgba(244, 111, 54, 0.08); }
+.card-row > strong { color: #f46f36; font-size: 26px; font-weight: 900; min-width: 44px; }
 .card-row b { display: block; font-size: 20px; letter-spacing: 0.04em; }
 .card-row small { color: #a8a29e; font-size: 13px; }
 
 /* Zlatna traka */
-.traka { background: #d4a72c; color: #14110f; padding: 22px 0; }
+.traka { background: #f46f36; color: #14110f; padding: 22px 0; }
 .traka strong { display: block; font-size: 22px; font-weight: 900; letter-spacing: 0.06em; }
 .traka span { font-family: system-ui, sans-serif; font-size: 14px; }
 
@@ -67,8 +64,8 @@ section { padding: 88px 0; }
 .galerija figcaption { padding: 14px 16px; font-size: 16px; font-weight: 800; letter-spacing: 0.08em; }
 
 .koraci { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
-.koraci > div { border-top: 3px solid #d4a72c; background: #f5f2ee; padding: 24px; }
-.koraci strong { display: block; font-size: 40px; font-weight: 900; color: #8a6a12; line-height: 1; margin-bottom: 10px; }
+.koraci > div { border-top: 3px solid #f46f36; background: #f5f2ee; padding: 24px; }
+.koraci strong { display: block; font-size: 40px; font-weight: 900; color: #c2410c; line-height: 1; margin-bottom: 10px; }
 .koraci b { display: block; font-size: 20px; letter-spacing: 0.05em; margin-bottom: 6px; }
 .koraci p { color: #57534e; font-size: 15px; line-height: 1.55; }
 
