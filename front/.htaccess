@@ -7,3 +7,12 @@ DirectoryIndex index.html
     Header set Cache-Control "no-cache"
   </FilesMatch>
 </IfModule>
+
+# http → https. Loopia ispred Apache-a ima proxy koji Apache-u uvek javlja http,
+# pa se pravi protokol čita iz X-Forwarded-Proto (inače bi https zahtevi išli u petlju).
+# shortcut: 302 dok se ne potvrdi da radi, posle može 301.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP:X-Forwarded-Proto} =http
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=302,L]
+</IfModule>
