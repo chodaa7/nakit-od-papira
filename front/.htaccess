@@ -1,18 +1,24 @@
-# Loopia (Apache): početna je index.html, a HTML se uvek proverava sa serverom
-# da bi se nova verzija sajta videla odmah. CSS ima ?v=<commit> u linku, pa sme da se kešira.
+# Loopia (Apache): početna je index.html, greška 404 ima svoju stranicu.
 DirectoryIndex index.html
+ErrorDocument 404 /404.html
 
+# Keširanje: HTML se uvek proverava sa serverom (nova verzija se vidi odmah).
+# CSS, slike i font imaju ?v=<commit> u linkovima (dodaje ga objava), pa smeju godinu dana.
 <IfModule mod_headers.c>
   <FilesMatch "\.html$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
+  <FilesMatch "\.(css|jpg|png|svg|woff2)$">
+    Header set Cache-Control "public, max-age=31536000"
+  </FilesMatch>
 </IfModule>
 
-# http → https. Loopia ispred Apache-a ima proxy koji Apache-u uvek javlja http,
+# Sve ide na https://fiona.rs (bez www), trajno (301).
+# Loopia ispred Apache-a ima proxy koji Apache-u uvek javlja http,
 # pa se pravi protokol čita iz X-Forwarded-Proto (inače bi https zahtevi išli u petlju).
-# shortcut: 302 dok se ne potvrdi da radi, posle može 301.
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\. [NC,OR]
   RewriteCond %{HTTP:X-Forwarded-Proto} =http
-  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=302,L]
+  RewriteRule ^ https://fiona.rs%{REQUEST_URI} [R=301,L]
 </IfModule>
